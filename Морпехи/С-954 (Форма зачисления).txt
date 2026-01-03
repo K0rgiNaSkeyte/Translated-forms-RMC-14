@@ -1,5 +1,5 @@
-[color=#1b67a5]█[/color][color=#ffffff]░░[/color][color=#383838]█ [color=#1b67a5]█▄[/color] █[/color] [head=3]К[/head][bold]орпус [head=3]М[/head]орской [head=3]П[/head]ехоты[/bold]      [bold]Форма:  [/bold][color=#ff0000]C-594[/color]
-[color=#383838]▀▄▄[color=#1b67a5]▀[/color] █[/color] [color=#1b67a5]▀█[/color] [color=#AAAAAA][italic]КСША "Алмайер" ; 4-ая рота "Падающие Соколы"[/color][/italic]
+﻿[color=#1b67a5]█[/color][color=#ffffff]░░[/color][color=#383838]█ [color=#1b67a5]█▄[/color] █[/color] [head=3]К[/head][bold]орпус [head=3]М[/head]орской [head=3]П[/head]ехоты[/bold]      [bold]Форма:  [/bold][color=#ff0000]C-594[/color]
+[color=#383838]▀▄▄[color=#1b67a5]▀[/color] █[/color] [color=#1b67a5]▀█[/color] [color=#AAAAAA][italic]УДКТ "Алмайер" ; 4-ая рота "Пикирующие Соколы"[/color][/italic]
 [color=#383838]▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
 [color=#1b67a5]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
                   [head=1]Форма зачисления[/head]
@@ -16,6 +16,6 @@
 [italic]Вышеуказанный подписавший настоящим зачисляется в Корпус Морской Пехоты Соединенных Штатов Америки в звании рядового на должность [bold][form][/bold][/italic].
 
 [bold]Утверждено,[/bold]
-[color=#1b67a5][italic][signature] | КСША "Алмайер"[/italic][/color]
+[color=#1b67a5][italic][signature] | УДКТ "Алмайер"[/italic][/color]
 [color=#AAAAAA]===================================================[/color]
 [italic][color=#E41B1B]Использование данного документа в нарушение Военного Закона КМП и политики КМП США MIL-891 является нарушением федерального закона и приведет к судебному преследованию.[/color][/italic]
