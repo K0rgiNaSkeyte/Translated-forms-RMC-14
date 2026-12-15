@@ -30,7 +30,7 @@
 [head=2]7. [/head][italic][color=#AAAAAA]Обе стороны заявляют, что внимательно прочитали и полностью понимают все положения настоящего Соглашения об отказе от ответственности и что они свободно, осознанно и добровольно соглашаются с этим Соглашением.[/italic][/color]
 [color=#AAAAAA]===================================================[/color]
 [bold]Подписано,[/bold]
-[bold][color=#134975][signature][/color][/bold] | КСША "Алмайер"
+[bold][color=#134975][signature][/color][/bold] | [ship]
 
-[color=#AA8760][signature] | [italic]КСША "Алмайер"[/italic][/color]
+[color=#AA8760][signature] | [italic][ship][/italic][/color]
 [color=#eb7a23][bolditalic]Вестон-Ямада[/color] Отдел Специальных Услуг[/bolditalic]

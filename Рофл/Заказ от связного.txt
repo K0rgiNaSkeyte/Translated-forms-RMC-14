@@ -8,7 +8,7 @@
 [head=3][bolditalic]Код срочности: [/bolditalic][color=red]КРАСНЫЙ[/color][/head]
 
 [bolditalic]Заказавший связной: [/bolditalic][color=#25b266][signature][/color]
-     [italic]Адрес доставки: [/italic][color=#1b67a5]УДКТ "Алмайер", ZPT-404[/color]
+     [italic]Адрес доставки: [/italic][color=#1b67a5][ship], ZPT-404[/color]
 
 [bolditalic]Адресат заказа:[/bolditalic] Pizza Galaxy, Outpost Zeta, LV-759 Hybrisa Prospera
 [bolditalic]Номер телефона: [/bolditalic](690) 825-1979
@@ -53,7 +53,7 @@
 [italic]Если у вас есть какие-либо вопросы или жалобы, пожалуйста, свяжитесь с соответствующим отделом обслуживания клиентов. [/italic]
 [italic][bold][color=#eb7a23]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color][/bold][/italic]
 [bold]Подписано,[/bold]
-[color=#AA8760][signature] | [italic]УДКТ Алмайер[/italic][/color]
+[color=#AA8760][signature] | [italic]ВКСШ Алмайер[/italic][/color]
 [color=#eb7a23][bolditalic]Вестон-Ямада[/color] Отдел Специальных Услуг[/bolditalic]
 [color=#383838]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/color]
                             [color=#a62d2d][head=3]КОНФИДЕНЦИАЛЬНО[/head][/color]

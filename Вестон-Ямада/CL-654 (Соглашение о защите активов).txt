@@ -11,8 +11,8 @@
 
 Подписано,
 [italic][signature],[/italic]
-[bold]Командующий, КСША "Алмайер"[/bold]
+[bold]Командующий, [ship][/bold]
 [color=#eb7a23][italic]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/italic][/color]
-[color=#AA8760][signature] | [italic]КСША "Алмайер"[/italic][/color]
+[color=#AA8760][signature] | [italic][ship][/italic][/color]
 [color=#eb7a23][bolditalic]Вестон-Ямада[/color] Отдел Специальных Услуг[/bolditalic]
 [color=#383838]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]

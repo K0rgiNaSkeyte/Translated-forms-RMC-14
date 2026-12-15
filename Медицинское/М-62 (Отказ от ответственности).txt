@@ -1,5 +1,5 @@
 ﻿[color=#5f698a]█[/color][color=#ffffff]░░[/color][color=#5f698a]█ [color=#5B97BC]█[/color]▀[/color] [head=3]К[/head][bold]орпус [head=3]М[/head]орской [head=3]П[/head]ехоты[/bold]      [bold]Форма:  [/bold][color=#ff0000]M-62[/color]
-[color=#5f698a]▀▄▄▀ ▄[/color][color=#5B97BC]█[/color] [color=#AAAAAA][italic]УДКТ "Алмайер"; 4-ая рота "Пикирующие Соколы"[/color][/italic]
+[color=#5f698a]▀▄▄▀ ▄[/color][color=#5B97BC]█[/color] [color=#AAAAAA][italic][ship]; 4-ая рота "Пикирующие Соколы"[/color][/italic]
 [color=#134975]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
    [head=2][color=#5B97BC]Отказ от медицинской ответственности[/color][/head]
                                         

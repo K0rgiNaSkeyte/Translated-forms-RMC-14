@@ -8,7 +8,7 @@
 [color=#383838]▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
 [color=#eb7a23]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
 [bold]Адресат:[/bold] 
-[head=3]Адресант:[/head] [bolditalic]Офис корпоративного связного [/bold]|[bold] КСША[/bolditalic] [bolditalic]"Алмайер"[/bolditalic]
+[head=3]Адресант:[/head] [bolditalic]Офис корпоративного связного [/bold]|[bold] ВКСШ[/bolditalic] [bolditalic]"Алмайер"[/bolditalic]
 [bold]Код подтверждения:[/bold] [bolditalic]1[color=#6FD15C] Чарли[/color]-[color=#6FD15C]Лима[/color][/bolditalic]
 [italic][bold][color=#134975]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color][/bold][/italic]
 [bolditalic]Доброе утро,[/bolditalic]
@@ -17,5 +17,5 @@
 
 [bold]Подписано,[/bold]
 [color=#1b67a5][italic][signature]E[/italic][/color] 
-[bolditalic]Корпоративный связной [/bolditalic]|[bold] КСША[/bold] [bolditalic]"Алмайер"[/bolditalic]
+[bolditalic]Корпоративный связной [/bolditalic]|[bold] ВКСШ[/bold] [bolditalic]"Алмайер"[/bolditalic]
 [italic][bold][color=#134975]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color][/bold][/italic]

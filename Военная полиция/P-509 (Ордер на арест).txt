@@ -1,5 +1,5 @@
 ﻿[color=#8c0000]█[/color][color=#ffffff]░░[/color][color=#383838]█ [color=#8c0000] █[/color]▀[/color][head=3] К[/head][bold]орпус [head=3]М[/head]орской [head=3]П[/head]ехоты[/bold]        [bold]Ордер №[/bold][color=#ff0000][form][/color]
-[color=#383838]▀▄▄[color=#8c0000]▀[/color]  ▄[/color][color=#8c0000]█[/color] [color=#AAAAAA][italic]УДКТ "Алмайер"; 4-ая рота "Пикирующие Соколы"[/color][/italic]  
+[color=#383838]▀▄▄[color=#8c0000]▀[/color]  ▄[/color][color=#8c0000]█[/color] [color=#AAAAAA][italic][ship]; 4-ая рота "Пикирующие Соколы"[/color][/italic]  
 [color=#8c0000]▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
 [color=#383838]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
                           [head=1][color=#ff0000]Ордер на арест[/color][/head]
@@ -33,6 +33,6 @@
 
 [bold]Подписано,[/bold]
 [color=#AA8760][italic][signature][/italic][/color]
-Начальник Военной Полиции, [italic]УДКТ Алмайер[/italic]
+Начальник Военной Полиции, [italic]ВКСШ Алмайер[/italic]
 [italic][bold][color=#134975]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color][/bold][/italic]
 [italic][color=#E41B1B]Использование данного документа в нарушение законов США и политики КМП США MIL-891 является нарушением федерального закона и приведет к судебному преследованию.[/color][/italic]
