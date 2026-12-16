@@ -12,8 +12,8 @@
 
             [head=1]Корреспонденция БКМ[/head]
 [color=#681f1f]▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
-[bolditalic]Адресант: [/bolditalic][color=red][signature][/color]
-[bolditalic]Адресат: [/bolditalic][color=red][form], UNS Almayer[/color]
+[bolditalic]Отправитель: [/bolditalic][color=red][signature][/color]
+[bolditalic]Получатель: [/bolditalic][color=red][form], [ship][/color]
 [bolditalic]Тема: [/bolditalic][color=red][form][/color]
 [color=#681f1f]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][color=#000]
 [italic]Приветствуем [form],

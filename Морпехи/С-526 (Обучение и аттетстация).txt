@@ -16,7 +16,7 @@
 [bullet]Обучение: [ [form] ]
 [bullet]Аттестация: [ [form] ]
 
-Я, [italic][signature][/italic], соглашаюсь пройти назначенное обучение/аттестацию на ВКСШ [italic]Алмайер[/italic].
+Я, [italic][signature][/italic], соглашаюсь пройти назначенное обучение/аттестацию на [ship].
 [bold]Подписано,[/bold]
 [color=#134975][italic][signature][/italic][/color]
 [color=#134975]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/color]

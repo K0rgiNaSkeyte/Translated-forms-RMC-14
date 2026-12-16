@@ -5,13 +5,13 @@
                 [color=goldenrod][head=2]Сообщение регионального
                           командования[/head][/color]
                                              [color=#383838]✦✧✦✧✦[/color]
-[bold]Адресат:[/bold] [italic][form][/italic]
-[bold]Адресант:[/bold] [bolditalic][color=#1b67a5]Региональное Командование КМП США[/color] | [color=#cb0000]ГСO Чинхук-91[/color] [/bolditalic]
+[bold]Получатель:[/bold] [italic][form][/italic]
+[bold]Отправитель:[/bold] [bolditalic][color=#1b67a5]Региональное Командование КМП США[/color] | [color=#cb0000]ГСO Чинхук-91[/color] [/bolditalic]
 [color=#134975]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
 [form][bold]
 
 Подписано,
-[color=#dfc189][italic]1-ый лейтенант NAMEHERE[/italic][/color] 
+[color=#dfc189][italic]1-й лейтенант [form][/italic][/color] 
 [/bold][italic]Офицер Коммуникаций[/italic]
 [bolditalic]Региональное Командование Корпуса Морской Пехоты США[/bolditalic]
 [color=#134975]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]

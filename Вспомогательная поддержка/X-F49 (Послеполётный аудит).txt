@@ -6,7 +6,7 @@
 [bold]Наименование транспортника AUD-25:[/bold] [form]
 
 [head=3][bold]Пункты послеполетного аудита:[/bold][/head]
-Отметки: [color=#00bd09][bold]Отличное[/bold][/color], [color=#1b67a5][bold]Удовлетворительное[/bold][/color], [color=#f39f27][bold]Плохое[/bold][/color], [color=#E41B1B][bold]Критичное[/bold][/color],[color=black] или [bold]Потеряное[/bold] для каждого элемента. 
+Отметки: [color=#00bd09][bold]Отличное[/bold][/color], [color=#1b67a5][bold]Удовлетворительное[/bold][/color], [color=#f39f27][bold]Плохое[/bold][/color], [color=#E41B1B][bold]Критичное[/bold][/color],[color=black] или [bold]Потерянное[/bold] для каждого элемента. 
 
 [bold]Состояние корпуса[/bold]: [form]
 [italic]Заметки: [form][/italic]

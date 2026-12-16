@@ -4,8 +4,8 @@
 [color=#1b67a5]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
  [head=1]Переписка с командованием[/head]
 
-[bold]Адресат:[/bold] [bolditalic][color=#1b67a5]Региональное командование КМП США[/color] | [color=#cb0000]GSO Chinook-91[/color] [/bolditalic]
-[bold]Адресант:[/bold] [form] | [color=#cb0000]ВКСШ [italic]Алмайер[/italic][/color]
+[bold]Получатель:[/bold] [bolditalic][color=#1b67a5]Региональное командование КМП США[/color] | [color=#cb0000]GSO Chinook-91[/color] [/bolditalic]
+[bold]Отправитель:[/bold] [form] | [color=#cb0000][ship][/color]
 [bold]Тема:[/bold] [italic][form][/italic]
 ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
 [italic]Региональное командование,

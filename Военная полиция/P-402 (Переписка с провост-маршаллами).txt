@@ -5,8 +5,8 @@
                                 [head=1]Переписка с
        провост-маршаллами[/head]
 
-[bold]Адресат:[/bold] Офис[color=#cb0000][bold] Провост Маршаллов[/bold][/color]
-[bold]Адресант:[/bold] [italic][form][/italic]
+[bold]Получатель:[/bold] Офис[color=#cb0000][bold] Провост Маршаллов[/bold][/color]
+[bold]Отправитель:[/bold] [italic][form][/italic]
 [color=#134975][bold]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color][/bold]
 [italic][form][/italic]
 

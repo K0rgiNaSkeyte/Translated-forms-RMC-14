@@ -2,7 +2,7 @@
 [color=#5f698a]▀▄▄[color=#bbaea9]▀[/color] ▄[/color][color=#bbaea9]█[/color] [color=#AAAAAA][italic][ship]; 4-ая рота "Пикирующие Соколы"[/color][/italic]
 [color=#6e6e6e]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
           [head=1]Санитарная инспекция 
-      столовой "Алмайера"[/head]
+      столовой [ship][/head]
 [color=#5f698a][italic]▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬[/italic][/color]
 [head=2]Чек-лист[/head]
 [italic]Укажите "Да"(✓), "Нет"(✕) или "Не уверены"(?) в полях ниже.[/italic]

@@ -12,8 +12,8 @@
                             [head=1]Корреспонденция
                             свободной прессы[/head]
 [color=#2E68AF]▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
-[bolditalic]Адресант: [/bolditalic][color=red][signature][/color]
-[bolditalic]Адресат: [/bolditalic][color=red][form], UNS Almayer[/color]
+[bolditalic]Отправитель: [/bolditalic][color=red][signature][/color]
+[bolditalic]Получатель: [/bolditalic][color=red][form], [ship][/color]
 [bolditalic]Тема: [/bolditalic][color=red][form][/color]
 [color=#2E68AF]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][color=#000]
 [italic]Приветствуем [form],

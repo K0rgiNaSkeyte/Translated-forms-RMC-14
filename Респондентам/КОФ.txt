@@ -16,8 +16,8 @@
                                         
                              [head=1]Сообщение[/head]
 [color=#666]▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
-[bolditalic]Адресант: [/bolditalic][color=red][signature][/color]
-[bolditalic]Адресат: [/bolditalic][color=red][form][/color]
+[bolditalic]Отправитель: [/bolditalic][color=red][signature][/color]
+[bolditalic]Получатель: [/bolditalic][color=red][form][/color]
 [bolditalic]Тема: [/bolditalic][color=red][form][/color]
 [color=#666]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][color=#000]
 [italic][form],

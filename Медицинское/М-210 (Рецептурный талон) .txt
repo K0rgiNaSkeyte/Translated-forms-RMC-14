@@ -16,8 +16,8 @@
 
 [head=3][color=#1b67a5]Предписанное лекарство[/color][/head]
 [bold]Лечение:[/bold] [form]
-[bold]Дозы:[/bold] [form] [italic]Example: 15u[/italic]
-[bold]Количество:[/bold] [form] [italic]Example: 18 pills[/italic]
+[bold]Дозы:[/bold] [form] [italic]Пример: 15u[/italic]
+[bold]Количество:[/bold] [form] [italic]Пример: 18 таблеток[/italic]
 [bold]Частота:[/bold] [form]
 
 
