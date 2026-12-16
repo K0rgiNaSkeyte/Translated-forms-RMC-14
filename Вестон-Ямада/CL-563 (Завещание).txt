@@ -15,7 +15,7 @@
 
 [bold]Подписано,[/bold] 
 [italic][signature][/italic]
-КМП США 4-ая рота [italic]"Падающие Соколы"[/italic]
+КМП США 4-ая рота [italic]"Пикирующие Соколы"[/italic]
 [italic][bold][color=#eb7a23]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color][/bold][/italic]
 [bold]Утверждено,[/bold]
 [color=#AA8760][signature] | [italic][ship][/italic][/color]
